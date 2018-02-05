@@ -1,0 +1,1 @@
+We are a team of 4 working to design a 2D single platform game in C# on Unity. One of our team members has previous experience in Unity, so it will be a learning experience. We are also learning how to use GitHub and design a game. We will update our Wiki regularly, with progress and expectations as well as the design process.
