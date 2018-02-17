@@ -8,3 +8,6 @@ Here we will add the features that we are working on and cross them out as we pr
 
 
 Future Plans: 
+
+- We've been brainstorming certain attributes that we can add to the game to make it different from other basic games. We've considered adding personality traits and have it affect your user throughout different parts of the game based on these traits. 
+- We still plan on adding fighting implementations after we develop better Unity skills
