@@ -1,9 +1,9 @@
 Here we will add the features that we are working on and cross them out as we progress:
 
-1. Create a layout (flat environment)
-2. Create a character (basic character/sprite)
+1. Create a layout (flat environment) - DONE
+2. Create a character (basic character/sprite) - DONE
 3. Create listeners for the controls
-4. Implement basic movement functions
+4. Implement basic movement functions - DONE
 
 
 
