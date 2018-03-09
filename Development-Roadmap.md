@@ -14,3 +14,8 @@ Future Plans:
 - We still plan on adding fighting implementations after we develop better Unity skills
 - Figuring out if we're doing a fighting style game
 - Figuring out if we're doing a game that runs vertically
+
+GOALS - 
+
+Sync up the sprite and the background (theme-wise) 
+Are we doing a fighting style game or a jumping game with *enemies* or things to get in the user's way
