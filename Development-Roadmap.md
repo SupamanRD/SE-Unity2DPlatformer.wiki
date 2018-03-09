@@ -4,6 +4,7 @@ Here we will add the features that we are working on and cross them out as we pr
 2. Create a character (basic character/sprite) - DONE
 3. Create listeners for the controls
 4. Implement basic movement functions - DONE
+5. Add sound - DONE
 
 
 
