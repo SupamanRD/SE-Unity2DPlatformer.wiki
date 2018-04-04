@@ -5,6 +5,8 @@ Here we will add the features that we are working on and cross them out as we pr
 3. Create listeners for the controls
 4. Implement basic movement functions - DONE
 5. Add sound - DONE
+6. Attacks reduce the enemies health
+7. User health bar
 
 
 
@@ -19,3 +21,4 @@ GOALS -
 
 Sync up the sprite and the background (theme-wise) 
 Are we doing a fighting style game or a jumping game with *enemies* or things to get in the user's way
+Figure out better fighting-style game attributes
