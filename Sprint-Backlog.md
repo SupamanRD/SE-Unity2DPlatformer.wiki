@@ -6,7 +6,7 @@ design sprite aesthetically
 
 lay out future plans
 
-**COMPLETED: **
+**COMPLETED:**
 
 -backdrop
 
