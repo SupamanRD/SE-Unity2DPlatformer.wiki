@@ -1,26 +1,31 @@
 **TO DO:** 
 
--edit basic movement
+- edit basic movement
 
--design sprite aesthetically
+- design sprite aesthetically
 
--lay out future plans
+- lay out future plans
+
+
 
 **COMPLETED:**
 
--backdrop
+- backdrop
 
--sprite creation
+- sprite creation
 
--create a menu to save or load a game
+- create a menu to save or load a game
 
--enemies
+- enemies
 
--victory screen that is triggered when all enemies are dead
+- victory screen that is triggered when all enemies are dead
+
+- health hud and a hurt box to the character that detects the collision, subtracts health, checks to see if the player is dead and launches the game over screen
+
 
 
 **FUTURE PLANS:**
 
--Attack damage
+- attack damage
 
--Enemies that attack player
+- enemies that attack player
