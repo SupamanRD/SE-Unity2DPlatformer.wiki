@@ -1,4 +1,5 @@
 User Stories (updated):
+
 As a fast and mobile character, I want to optimize my play in order to beat previous times and scores.
 
 As a video game player (end user), I want a game that is both fun and user friendly.
