@@ -31,3 +31,5 @@
 - enemies that attack player
 
 - enemy hit boxes
+
+-ground based enemy
