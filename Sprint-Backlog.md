@@ -1,10 +1,10 @@
 **TO DO:** 
 
-edit basic movement
+-edit basic movement
 
-design sprite aesthetically
+-design sprite aesthetically
 
-lay out future plans
+-lay out future plans
 
 **COMPLETED:**
 
