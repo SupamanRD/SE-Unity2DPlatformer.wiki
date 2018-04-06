@@ -29,3 +29,5 @@
 - attack damage
 
 - enemies that attack player
+
+- enemy hit boxes
