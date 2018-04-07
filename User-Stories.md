@@ -10,4 +10,4 @@ As a video game player, I want a game that is challenging with many components
 
 As a video game player, I want to to view a game that is aesthetically pleasing and goes into depth with the story line
 
-As a student, I want to enjoy a game that is not very time intensive 
+As a student, I want to enjoy a game that is not very time intensive to allow for free time
