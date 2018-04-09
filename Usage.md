@@ -1,8 +1,11 @@
 **1.**
+
 **2. Functionality**
-	This project is a 2D platformer. The player moves horizontally on the screen and can jump onto platforms throughout the map. There are enemies randomly spawned in different areas of the map, each seeking to damage the player by contact. In order to damage the enemies, the player must input the Z key while near an enemy. Each level contains a timer and a certain number of enemy waves. Once a level is cleared, a victory screen is prompted and the player can select to quit or move on to the next level. If the level is not cleared in time, a game over screen is prompted. The game over screen is also prompted when the player’s health falls to 0.
+
+This project is a 2D platformer. The player moves horizontally on the screen and can jump onto platforms throughout the map. There are enemies randomly spawned in different areas of the map, each seeking to damage the player by contact. In order to damage the enemies, the player must input the Z key while near an enemy. Each level contains a timer and a certain number of enemy waves. Once a level is cleared, a victory screen is prompted and the player can select to quit or move on to the next level. If the level is not cleared in time, a game over screen is prompted. The game over screen is also prompted when the player’s health falls to 0.
   
 **3. Tutorial**
+
 _Keyboard Controls_
 Run Left - Left Arrow Key
 Run Right - Right Arrow Key
@@ -19,6 +22,7 @@ _Objective_
 The main objective of the game is to kill waves of enemies on a certain level within the given time limit. There will be a given number of waves on each level and every enemy will be spawned at random areas of the map and pursue the player. If the player is able to successfully fulfill the objective, they will move on to the next level. If the player dies or time runs out, it will result in a “Game Over.”
 
 **4. Unreliable Inputs**
+
 _Run_
 The player may stop moving from time to time while running in a certain direction. The run animation is still active. In order to release from this, the player has to either run in the opposite direction or jump.
 
