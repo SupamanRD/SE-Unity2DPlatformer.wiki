@@ -1,5 +1,15 @@
-Level One: Day Time. Pixelated Sea and Trees. Three cloud platforms.
+Level One
+Waves: 1
+Time Limit: 90 seconds
+Day Time. Pixelated Sea and Trees. Three cloud platforms.
+                  
+Level Two: 
+Waves: TBD
+Time Limit: 90 seconds
+Morning. Painted Mountains and Sky. Five cloud platforms.
 
-Level Two: Morning. Painted Mountains and Sky.
 
-Level Three: Noon. Painted Hills and Sun Setting.
+Level Three: 
+Waves: TBD
+Time Limit: 90 seconds
+Noon. Painted Hills and Sun Setting. Seventeen cloud platforms.
