@@ -1,4 +1,5 @@
 **1. Installation Instructions**
+In order to run the game, you must have three things in a folder together. The build .exe file for the game. This the the executable It must also contain a BuildName_Data folder, this has the build info for the unity engine to read at run time. Finally, you must have the UnityPlayer.dll, which is a necessary folder in order for your system to detect and run a Unity executable correctly. Double click the .exe in order to run the game.
 
 **2. Functionality**
 
