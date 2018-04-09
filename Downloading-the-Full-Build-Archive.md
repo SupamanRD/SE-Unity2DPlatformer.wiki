@@ -1,0 +1,1 @@
+In order to download a full .zip archive of our build, please go to https://www.dropbox.com/s/foe7g0811db266v/FullBuild.zip?dl=0 to download it. Extract the contents to a folder of your choosing and double click "Milestone5.exe" from within this folder to run the final build. For more information on the executable, see our section on Running the Game.
