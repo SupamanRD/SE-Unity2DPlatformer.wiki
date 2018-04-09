@@ -7,24 +7,35 @@ This project is a 2D platformer. The player moves horizontally on the screen and
 **3. Tutorial**
 
 _Keyboard Controls_
+
 Run Left - Left Arrow Key
+
 Run Right - Right Arrow Key
+
 Jump - Spacebar
+
 Attack - Z
 
 _XBOX Controls_
+
 Run Left - Shift Analog Stick to the Left
+
 Run Right - Shift Analog Stick to Right
+
 Jump - A Button
+
 Attack - X Button
 
 _Objective_
+
 The main objective of the game is to kill waves of enemies on a certain level within the given time limit. There will be a given number of waves on each level and every enemy will be spawned at random areas of the map and pursue the player. If the player is able to successfully fulfill the objective, they will move on to the next level. If the player dies or time runs out, it will result in a “Game Over.”
 
 **4. Unreliable Inputs**
 
 _Run_
+
 The player may stop moving from time to time while running in a certain direction. The run animation is still active. In order to release from this, the player has to either run in the opposite direction or jump.
 
 _Jump_
+
 The spacebar key may need to be input multiple times in order for the jump to occur.
