@@ -1,4 +1,4 @@
-**1.**
+**1. Installation Instructions**
 
 **2. Functionality**
 
